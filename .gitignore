@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Old patched install (not part of clean project)
+twitter-mcp/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor directories and files
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript incremental compilation
+*.tsbuildinfo
+
+# Session notes and task tracking (local only)
+Notes/
+tasks/
+
+# Playwright artifacts
+.playwright-mcp/
+
+# Auth credentials
+*.creds.json
